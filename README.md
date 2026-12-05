@@ -11,15 +11,15 @@
 ### About Me  
 
 -  Pursuing a **dual degree in Computer Science and Business Administration with Technology**  
--  Conducting research in **Machine Learning and Deep Learning architectures**, focused on model performance and optimization  
--  Conducting research in papers of ML, DL and agentic programming
+-  Conducting research in **Machine Learning and Deep Learning architectures**, focused on pre-training architectures  
+-  Conducting research in papers of Machine Learning, Deep Learning and agentic programming
 
 ---
 
 ### Tech Stack  
 
 #### Languages & Frameworks  
-`Python` · `TensorFlow` · `Keras` · `PyTorch` · `FastAPI` · `Java` · `C#` 
+`Python` · `PyTorch`, `TensorFlow` · `Keras` · `FastAPI` · `Java` · `C#` 
 
 #### Tools & Platforms  
 `Docker` · `GitHub` · `Linux(WSL)` · `Jupyter` · `VS Code` · `CUDA`  
